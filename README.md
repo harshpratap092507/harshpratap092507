@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Software Engineer · Frontend, Design Systems, Enterprise UI</b><br/>
-  Bengaluru, India
+  Delhi, India
 </p>
 
 <p align="center">

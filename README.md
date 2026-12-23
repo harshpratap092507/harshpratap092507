@@ -11,7 +11,7 @@
   <img src="https://komarev.com/ghpvc/?username=harshpratap092507&label=Profile%20views&color=1456D6&style=for-the-badge" alt="Profile views" />
 </p>
 
-<img align="right" src="https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif" width="300" alt="" />
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="360" alt="" />
 
 ### About me
 
